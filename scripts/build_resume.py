@@ -164,7 +164,7 @@ bullet(
 bullet(
     "Redesigned Leviathan's three-stage cascade elevator reaching 7.5 ft using two "
     "Kraken X60 motors and a 5:1 reduction; added constant-force spring assistance, "
-    "reducing measured extension time from 3.5 s to 1.8 s (2025)"
+    "reducing measured extension time from 3.5 s to under 1 s (2025)"
 )
 bullet(
     "Helped reduce robot weight from 134 lb to 114 lb, below the 115 lb limit, by "
