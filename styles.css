@@ -211,7 +211,7 @@ img { display: block; max-width: 100%; }
 .project-photo a { display: block; }
 .project-photo img { width: 100%; height: 390px; object-fit: contain; border-radius: 6px; }
 .project-overview-winder { grid-template-columns: 1fr; gap: 20px; }
-.project-photo-winder img { height: auto; aspect-ratio: 8 / 5; object-fit: cover; object-position: 50% 20%; }
+.project-photo-winder img { height: auto; }
 figcaption { margin-top: 8px; font-size: 14px; line-height: 1.5; }
 .photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; margin: 16px 0 32px; }
 .photo-grid figure { min-width: 0; }
