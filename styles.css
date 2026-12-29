@@ -223,12 +223,9 @@ a { text-underline-offset: 3px; }
 .project-photo-winder img { height: auto; }
 figcaption { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.5; }
 .photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; margin: 16px 0 32px; }
-.photo-grid figure { min-width: 0; }
-.photo-grid a { display: flex; align-items: center; justify-content: center; height: 280px; }
-.photo-grid img { width: 100%; height: 100%; object-fit: scale-down; border-radius: 6px; }
-.practice-photo { max-width: 382px; margin: 16px 0 32px; }
-.practice-photo a { display: block; }
-.practice-photo img { width: 100%; height: auto; border-radius: 6px; }
+.photo-grid figure { min-width: 0; text-align: center; }
+.photo-grid a { display: flex; align-items: flex-end; justify-content: center; height: 280px; }
+.photo-grid img { width: auto; height: auto; max-height: 100%; border-radius: 6px; }
 .project-nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-top: 24px; margin-top: 40px; border-top: 1px solid var(--border); font-size: 16px; }
 
 /* Resume and footer */
@@ -278,7 +275,8 @@ footer p { font-size: 13px; }
     .project-photo img { height: 320px; }
     .project-photo-winder img { height: auto; }
     .photo-grid { grid-template-columns: 1fr; }
-    .photo-grid a { height: 300px; }
+    .photo-grid a { height: auto; }
+    .photo-grid img { max-height: 300px; }
     .resume-embed iframe { height: 640px; }
 }
 @media (prefers-reduced-motion: reduce) {
