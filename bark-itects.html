@@ -22,7 +22,7 @@
     <meta name="twitter:description" content="Bark-itects: a wireless alert system for a diabetic alert service dog, built for Duke EGR 101.">
     <meta name="twitter:image" content="https://tommyc245.github.io/Tommy-Coen-Website/images/DukeCoursework/BarkitectsTeam.webp">
     <meta name="theme-color" content="#012169">
-    <link rel="stylesheet" href="styles.css?v=12">
+    <link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
     <a href="#main" class="skip-link">Skip to content</a>
@@ -40,11 +40,12 @@
             <div class="project-meta"><span class="project-year">2025</span><span class="project-tag">EGR 101</span></div>
             <h1>Bark-itects</h1>
             <p class="project-subtitle">Wireless Alert System for a Diabetic Alert Dog: Duke University</p>
+            <p class="project-summary">A wireless system that lets a diabetic alert dog trigger a vibrating bracelet for its handler by biting a pressure sensor.</p>
         </div>
         <div class="detail-body">
             <div class="my-role">
                 <div class="my-role-label">My Role</div>
-                <p>I did all CAD for our 4-person team, 3D printed both enclosures, and worked on the sensor and bringsel.</p>
+                <p>I modeled both enclosures for our four-person team and 3D printed them. I also worked on the pressure sensor and the bringsel, the piece the dog bites.</p>
             </div>
         </div>
         <div class="detail-images">
@@ -55,18 +56,18 @@
             </div>
         </div>
         <div class="detail-body">
-            <p>Our system lets a diabetic alert dog bite a pressure sensor in a bringsel to trigger a vibrating bracelet for its handler. I worked through four design revisions because the sensor first missed real bites, then triggered during ordinary movement.</p>
+            <p>I worked through four design revisions. The sensor initially missed bites, then triggered during ordinary movement.</p>
             <h2>The build</h2><ul>
                 <li>ESP-NOW between two Seeed XIAO ESP32C3 boards, with no phone or Wi-Fi</li>
                 <li>Team electronics: 3.7V 380mAh battery on each side</li>
             </ul>
-            <h2>Results vs. requirements</h2><ul>
+            <h2>Team test results</h2><ul>
                 <li>Weight: 41g vs. &lt;317g target, passed</li>
                 <li>Transmission reliability: approximately 91%</li>
                 <li>Battery life: 6.33 hr vs. 9 hr target, did not meet</li>
                 <li>Water resistance (IPX5-6): untested</li>
-                <li>Bite resistance: ~1 year, estimated from client experience</li>
             </ul>
+            <p>Bite resistance was estimated at about one year from client experience; it was not established by a year-long test.</p>
             <h2>Awards</h2>
                         <ul>
                             <li>Innovation in Design Award: Duke University</li>
