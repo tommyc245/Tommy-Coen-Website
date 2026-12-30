@@ -22,7 +22,7 @@
     <meta name="twitter:description" content="Bark-itects: a wireless alert system for a diabetic alert service dog, built for Duke EGR 101.">
     <meta name="twitter:image" content="https://tommyc245.github.io/Tommy-Coen-Website/images/DukeCoursework/BarkitectsTeam.webp">
     <meta name="theme-color" content="#012169">
-    <link rel="stylesheet" href="styles.css?v=19">
+    <link rel="stylesheet" href="styles.css?v=20">
 </head>
 <body>
     <a href="#main" class="skip-link">Skip to content</a>
@@ -34,40 +34,41 @@
             <a href="mailto:thomas.coen@duke.edu">Email</a>
         </div>
     </nav>
-    <main class="page-content" id="main">
+    <main class="page-content project-page" id="main">
         <a href="duke-coursework.html" class="back-link">← Duke Coursework</a>
-        <div class="detail-header">
-            <div class="project-meta"><span class="project-year">2025</span><span class="project-tag">EGR 101</span></div>
-            <h1>Bark-itects</h1>
-            <p class="project-subtitle">Wireless Alert System for a Diabetic Alert Dog: Duke University</p>
-            <p class="project-summary">A wireless system that lets a diabetic alert dog trigger a vibrating bracelet for its handler by biting a pressure sensor.</p>
-        </div>
-        <div class="detail-body">
-            <div class="my-role">
-                <div class="my-role-label">My Role</div>
-                <p>I modeled both enclosures for our four-person team and 3D printed them. I also worked on the pressure sensor and the bringsel, the piece the dog bites.</p>
+        <header class="project-intro">
+            <div class="detail-header">
+                <div class="project-meta"><span class="project-year">2025</span><span class="project-tag">EGR 101</span></div>
+                <h1>Bark-itects</h1>
+                <p class="project-summary">When a diabetic alert dog bites the pressure sensor, its handler’s bracelet vibrates.</p>
             </div>
-        </div>
+            <section class="my-role" aria-labelledby="my-role-title">
+                <h2 id="my-role-title" class="my-role-label">My role</h2>
+                <p>I modeled and 3D printed both enclosures. I also worked on the pressure sensor and the bringsel, the piece the dog bites.</p>
+            </section>
+        </header>
         <div class="detail-images">
             <figure><a href="images/DukeCoursework/BarkitectsBracelet.webp" target="_blank" rel="noopener" aria-label="Open full-size photo: Vibrating bracelet worn on a wrist"><img src="images/DukeCoursework/BarkitectsBracelet.webp" alt="Vibrating bracelet worn on a wrist" class="detail-img-main" fetchpriority="high" width="1200" height="1600"></a><figcaption>Vibrating bracelet worn on a wrist</figcaption></figure>
             <div class="detail-img-row">
-                <figure><a href="images/DukeCoursework/BarkitectsBringsel.webp" target="_blank" rel="noopener" aria-label="Open full-size photo: Augmented bringsel: dog interface"><img src="images/DukeCoursework/BarkitectsBringsel.webp" alt="Augmented bringsel: dog interface" loading="lazy" decoding="async" width="1200" height="1600"></a><figcaption>Augmented bringsel: dog interface</figcaption></figure>
+                <figure><a href="images/DukeCoursework/BarkitectsBringsel.webp" target="_blank" rel="noopener" aria-label="Open full-size photo: Bringsel with a bite sensor"><img src="images/DukeCoursework/BarkitectsBringsel.webp" alt="Bringsel with a bite sensor" loading="lazy" decoding="async" width="1200" height="1600"></a><figcaption>Bringsel with a bite sensor</figcaption></figure>
                 <figure><a href="images/DukeCoursework/BarkitectsEnclosure1.webp" target="_blank" rel="noopener" aria-label="Open full-size photo: Open bracelet enclosure with the battery and circuit board"><img src="images/DukeCoursework/BarkitectsEnclosure1.webp" alt="Open bracelet enclosure with the battery and circuit board" loading="lazy" decoding="async" width="1200" height="1600"></a><figcaption>Open bracelet enclosure with the battery and circuit board</figcaption></figure>
             </div>
         </div>
         <div class="detail-body">
-            <p>I worked through four design revisions. The sensor initially missed bites, then triggered during ordinary movement.</p>
-            <h2>The build</h2><ul>
+            <p>I revised the design four times. The sensor first missed bites, then triggered during normal movement.</p>
+            <h2>The build</h2>
+            <ul>
                 <li>ESP-NOW between two Seeed XIAO ESP32C3 boards, with no phone or Wi-Fi</li>
-                <li>Team electronics: 3.7V 380mAh battery on each side</li>
+                <li>A 3.7 V, 380 mAh battery in each unit</li>
             </ul>
-            <h2>Team test results</h2><ul>
-                <li>Weight: 41g vs. &lt;317g target, passed</li>
-                <li>Transmission reliability: approximately 91%</li>
-                <li>Battery life: 6.33 hr vs. 9 hr target, did not meet</li>
+            <h2>Team test results</h2>
+            <ul>
+                <li>Weight: 41 g against a 317 g limit</li>
+                <li>About 91% of transmissions succeeded</li>
+                <li>Battery life: 6.33 hours against a 9-hour target</li>
                 <li>Water resistance (IPX5-6): untested</li>
             </ul>
-            <p>Bite resistance was estimated at about one year from client experience; it was not established by a year-long test.</p>
+            <p>Based on the client’s experience, we estimated about a year before bite wear. We didn’t run a year-long test.</p>
             <h2>Awards</h2>
                         <ul>
                             <li>Innovation in Design Award: Duke University</li>

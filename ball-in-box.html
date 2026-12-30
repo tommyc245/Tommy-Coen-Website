@@ -22,7 +22,7 @@
     <meta name="twitter:description" content="Ball In The Box: a CNC-milled part with spherical faces, machined during the CTE Engineering Pathway.">
     <meta name="twitter:image" content="https://tommyc245.github.io/Tommy-Coen-Website/images/CNCWork/BallInBox.webp">
     <meta name="theme-color" content="#012169">
-    <link rel="stylesheet" href="styles.css?v=19">
+    <link rel="stylesheet" href="styles.css?v=20">
 </head>
 <body>
     <a href="#main" class="skip-link">Skip to content</a>
@@ -34,32 +34,30 @@
             <a href="mailto:thomas.coen@duke.edu">Email</a>
         </div>
     </nav>
-    <main class="page-content" id="main">
+    <main class="page-content project-page" id="main">
         <a href="cnc.html" class="back-link">← CNC & Manufacturing</a>
-        <div class="detail-header">
-            <div class="project-meta"><span class="project-year">2022</span><span class="project-tag">CNC Mill</span></div>
-            <h1>Ball In The Box</h1>
-            <p class="project-subtitle">CTE Engineering Pathway: Pacific Grove High School</p>
-            <p class="project-summary">A CNC milling exercise with a ball inside a box. I switched from aluminum to plywood after the first machining attempt.</p>
+        <header class="project-intro">
+            <div class="detail-header">
+                <div class="project-meta"><span class="project-year">2022</span><span class="project-tag">Pacific Grove High School CTE</span></div>
+                <h1>Ball In The Box</h1>
+                <p class="project-summary">A CNC milling exercise with a ball inside a box. I made the finished part in plywood.</p>
+            </div>
+            <section class="my-role" aria-labelledby="my-role-title">
+                <h2 id="my-role-title" class="my-role-label">My role</h2>
+                <p>I modeled the part and wrote the toolpaths in Fusion 360, then cut it on a Tormach 1100MX.</p>
+            </section>
+        </header>
+        <div class="detail-images part-gallery">
+            <figure><a href="images/CNCWork/BallInBox.webp" target="_blank" rel="noopener" aria-label="Open full-size photo: Ball In The Box: finished part"><img src="images/CNCWork/BallInBox.webp" alt="Ball In The Box: finished part" class="detail-img-main image-native" fetchpriority="high" width="374" height="497"></a><figcaption>Finished part</figcaption></figure>
+            <figure><a href="images/CNCWork/BallInBoxCAD.webp" target="_blank" rel="noopener" aria-label="Open full-size photo: Ball In The Box CAD model in Fusion 360"><img src="images/CNCWork/BallInBoxCAD.webp" alt="Ball In The Box CAD model in Fusion 360" loading="lazy" decoding="async" width="367" height="324"></a><figcaption>Fusion 360 model</figcaption></figure>
+            <figure><a href="images/CNCWork/BallInBoxCAM.webp" target="_blank" rel="noopener" aria-label="Open full-size photo: Ball In The Box machining toolpaths in Fusion 360"><img src="images/CNCWork/BallInBoxCAM.webp" alt="Ball In The Box machining toolpaths in Fusion 360" loading="lazy" decoding="async" width="376" height="335"></a><figcaption>Fusion 360 toolpaths</figcaption></figure>
         </div>
         <div class="detail-body">
-            <div class="my-role">
-                <div class="my-role-label">My Role</div>
-                <p>I did the CAD and CAM in Fusion 360 and machined this on a Tormach 1100MX CNC mill.</p>
-            </div>
-        </div>
-        <div class="detail-images">
-            <figure><a href="images/CNCWork/BallInBox.webp" target="_blank" rel="noopener" aria-label="Open full-size photo: Ball In The Box: finished part"><img src="images/CNCWork/BallInBox.webp" alt="Ball In The Box: finished part" class="detail-img-main image-native" fetchpriority="high" width="374" height="497"></a><figcaption>Ball In The Box: finished part</figcaption></figure>
-            <div class="detail-img-row">
-                <figure><a href="images/CNCWork/BallInBoxCAD.webp" target="_blank" rel="noopener" aria-label="Open full-size photo: Ball In The Box CAD model in Fusion 360"><img src="images/CNCWork/BallInBoxCAD.webp" alt="Ball In The Box CAD model in Fusion 360" loading="lazy" decoding="async" width="367" height="324"></a><figcaption>Ball In The Box CAD model in Fusion 360</figcaption></figure>
-                <figure><a href="images/CNCWork/BallInBoxCAM.webp" target="_blank" rel="noopener" aria-label="Open full-size photo: Ball In The Box machining toolpaths in Fusion 360"><img src="images/CNCWork/BallInBoxCAM.webp" alt="Ball In The Box machining toolpaths in Fusion 360" loading="lazy" decoding="async" width="376" height="335"></a><figcaption>Ball In The Box machining toolpaths in Fusion 360</figcaption></figure>
-            </div>
-        </div>
-        <div class="detail-body">
-            <p>I used an endmill for roughing and a ball-end mill for the spherical faces. The feeds were too aggressive for the aluminum, so I switched to plywood.</p>
-            <h2>What happened</h2><ul>
-                <li>Splintering on some faces from the wood grain</li>
-                <li>I'd try a different vise setup to hold the part more securely</li>
+            <p>I roughed the part with an end mill and cut the spherical faces with a ball-end mill. My feed rate was too high for aluminum, so I switched to plywood.</p>
+            <h2>Machining notes</h2>
+            <ul>
+                <li>The grain splintered on some faces</li>
+                <li>I’d change the vise setup to hold the part more securely</li>
             </ul>
         </div>
         <nav class="project-nav" aria-label="More projects">

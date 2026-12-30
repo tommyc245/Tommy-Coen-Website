@@ -160,7 +160,7 @@ a { color: var(--accent); text-underline-offset: 4px; }
 .card-summary { margin: 5px 0 8px; color: var(--muted); font-size: 14px; line-height: 1.4; }
 .pills { display: flex; flex-wrap: wrap; gap: 5px; }
 .card-body .pills { margin-top: auto; }
-.pill, .project-year, .project-tag {
+.pill {
     padding: 3px 9px;
     border-radius: 4px;
     background: var(--soft-blue);
@@ -169,7 +169,7 @@ a { color: var(--accent); text-underline-offset: 4px; }
     font-weight: 600;
     line-height: 1.45;
 }
-.pill-gray, .project-year { background: #edf0f2; color: #394b5e; }
+.pill-gray { background: #edf0f2; color: #394b5e; }
 .pill-green { background: #e6f2eb; color: #20513a; }
 
 /* Category and project pages */
@@ -190,25 +190,49 @@ a { color: var(--accent); text-underline-offset: 4px; }
 .back-link:hover { color: var(--accent); border-color: #788daf; }
 .page-title, .detail-header h1 { font-size: clamp(35px, 5.5vw, 56px); letter-spacing: -0.038em; line-height: 1.08; }
 .category-desc { max-width: 66ch; margin-block: 12px 18px; color: var(--muted); line-height: 1.6; }
-.detail-header { padding-bottom: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--line); }
-.project-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 13px; }
-.project-subtitle { margin-top: 10px; color: var(--muted); font-size: 14px; }
-.project-summary { max-width: 66ch; margin-top: 14px; font-size: clamp(16px, 2vw, 19px); }
+.project-page .back-link {
+    min-height: 32px;
+    margin-bottom: 12px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--accent);
+}
+.project-page .back-link:hover { text-decoration: underline; }
+.project-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    align-items: end;
+    gap: 22px 28px;
+    margin-bottom: 24px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--line);
+}
+.project-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 9px;
+    margin-bottom: 9px;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+}
+.project-tag::before { content: "·"; margin-inline-end: 9px; }
+.project-summary { max-width: 60ch; margin-top: 11px; line-height: 1.55; }
 .detail-body { max-width: 760px; overflow-wrap: break-word; }
 .detail-body p { margin-bottom: 14px; }
 .detail-body h2 { margin: 28px 0 12px; font-size: clamp(22px, 3vw, 30px); line-height: 1.18; letter-spacing: -0.025em; }
 .detail-body ul { margin: 0 0 16px; padding-left: 1.3em; }
 .detail-body li { margin-block: 4px; }
 .my-role {
-    margin-bottom: 28px;
-    padding: 17px 22px;
-    border-left: 3px solid var(--accent);
-    border-radius: 0 6px 6px 0;
-    background: var(--soft-blue);
+    padding: 13px 15px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: var(--surface);
+    font-size: 14px;
+    line-height: 1.5;
 }
-.my-role-label { margin-bottom: 5px; color: var(--accent); font-size: 13px; font-weight: 700; }
-.my-role p { margin: 0; }
-.project-status { margin-bottom: 16px; color: var(--muted); }
+.my-role-label { margin-bottom: 5px; color: var(--accent); font: 700 14px/1.4 var(--sans); }
 .project-nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-top: 24px; margin-top: 40px; border-top: 1px solid var(--line); font-size: 14px; font-weight: 650; }
 
 /* Project photos. Full size files open from the image links. */
@@ -218,17 +242,23 @@ a { color: var(--accent); text-underline-offset: 4px; }
 .detail-images figure, .detail-img-gallery figure, .photo-grid figure { min-width: 0; text-align: center; }
 .detail-images img, .detail-img-gallery img, .photo-grid img { margin-inline: auto; border-radius: 8px; }
 .detail-img-main { width: auto; height: auto; max-height: 560px; }
-.detail-img-row, .detail-img-gallery, .photo-grid { display: grid; gap: 16px; }
+.detail-img-row, .detail-img-gallery, .photo-grid, .part-gallery { display: grid; gap: 14px; }
 .detail-img-row, .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .detail-img-gallery { grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); margin-top: 24px; }
-.detail-img-row figure, .detail-img-gallery figure, .photo-grid figure {
-    padding: 14px;
+.part-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.detail-img-row figure, .detail-img-gallery figure, .photo-grid figure, .part-gallery figure {
+    margin: 0;
+    padding: 12px;
     border: 1px solid var(--line);
     border-radius: 8px;
     background: var(--surface);
 }
 .detail-img-row a, .detail-img-gallery a, .photo-grid a { display: flex; justify-content: center; align-items: flex-end; height: 250px; }
+.part-gallery a { display: flex; justify-content: center; align-items: flex-end; height: 200px; }
 .detail-img-row img, .detail-img-gallery img, .photo-grid img { width: auto; height: auto; max-height: 100%; }
+.part-gallery img { width: auto; height: auto; max-height: 100%; object-fit: contain; }
+/* Keep the CAD preview controls out of the thumbnail. */
+.part-gallery img:is([src$="CAD.webp"], [src$="CAM.webp"]) { clip-path: inset(1.5% 4%); }
 .photo-grid { margin-block: 16px 30px; }
 .project-photo img { width: 100%; height: auto; }
 figcaption { margin-top: 9px; color: var(--muted); font-size: 13px; line-height: 1.45; }
@@ -248,6 +278,13 @@ footer p { padding-top: 20px; border-top: 1px solid var(--line); color: var(--mu
 }
 @media (max-width: 900px) {
     .resume-embed { display: none; }
+}
+@media (max-width: 740px) {
+    .project-intro { grid-template-columns: 1fr; gap: 14px; margin-bottom: 18px; padding-bottom: 18px; }
+    .my-role { max-width: 550px; }
+    .part-gallery { grid-template-columns: 1fr; }
+    .part-gallery a { height: auto; }
+    .part-gallery img { max-height: 300px; }
 }
 @media (max-width: 640px) {
     :root { --nav-height: 59px; }
